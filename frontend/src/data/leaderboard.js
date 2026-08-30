@@ -1,0 +1,42 @@
+export const leaderboardData = {
+  currentUser: {
+    rank: 3,
+    name: 'Kishore M',
+    avatar: 'K',
+    level: 7,
+    levelTitle: 'Explorer',
+    xp: 12450,
+    weeklyXP: 2450,
+    monthlyXP: 8200,
+    streak: 12,
+    nextRankXPDiff: 1000,
+  },
+  timeframes: {
+    weekly: [
+      { rank: 1, name: 'Arjun Sharma', avatar: 'A', level: 18, levelTitle: 'Grandmaster', xp: 14800, badge: '🥇', isCurrentUser: false },
+      { rank: 2, name: 'Priya Sundaram', avatar: 'P', level: 15, levelTitle: 'Master', xp: 13450, badge: '🥈', isCurrentUser: false },
+      { rank: 3, name: 'Kishore M (You)', avatar: 'K', level: 7, levelTitle: 'Explorer', xp: 12450, badge: '🥉', isCurrentUser: true },
+      { rank: 4, name: 'Sneha Reddy', avatar: 'S', level: 12, levelTitle: 'Scholar', xp: 11200, badge: '', isCurrentUser: false },
+      { rank: 5, name: 'Rohit Kumar', avatar: 'R', level: 10, levelTitle: 'Practitioner', xp: 9870, badge: '', isCurrentUser: false },
+      { rank: 6, name: 'Aditi Verma', avatar: 'A', level: 9, levelTitle: 'Practitioner', xp: 8900, badge: '', isCurrentUser: false },
+      { rank: 7, name: 'Vikram Mehta', avatar: 'V', level: 8, levelTitle: 'Apprentice', xp: 7650, badge: '', isCurrentUser: false },
+      { rank: 8, name: 'Neha Gupta', avatar: 'N', level: 8, levelTitle: 'Apprentice', xp: 7200, badge: '', isCurrentUser: false },
+    ],
+    monthly: [
+      { rank: 1, name: 'Arjun Sharma', avatar: 'A', level: 18, levelTitle: 'Grandmaster', xp: 52400, badge: '🥇', isCurrentUser: false },
+      { rank: 2, name: 'Sneha Reddy', avatar: 'S', level: 12, levelTitle: 'Scholar', xp: 48900, badge: '🥈', isCurrentUser: false },
+      { rank: 3, name: 'Priya Sundaram', avatar: 'P', level: 15, levelTitle: 'Master', xp: 45200, badge: '🥉', isCurrentUser: false },
+      { rank: 4, name: 'Kishore M (You)', avatar: 'K', level: 7, levelTitle: 'Explorer', xp: 38750, badge: '', isCurrentUser: true },
+      { rank: 5, name: 'Rohit Kumar', avatar: 'R', level: 10, levelTitle: 'Practitioner', xp: 34100, badge: '', isCurrentUser: false },
+      { rank: 6, name: 'Vikram Mehta', avatar: 'V', level: 8, levelTitle: 'Apprentice', xp: 29800, badge: '', isCurrentUser: false },
+    ],
+    allTime: [
+      { rank: 1, name: 'Arjun Sharma', avatar: 'A', level: 18, levelTitle: 'Grandmaster', xp: 198000, badge: '🥇', isCurrentUser: false },
+      { rank: 2, name: 'Priya Sundaram', avatar: 'P', level: 15, levelTitle: 'Master', xp: 165400, badge: '🥈', isCurrentUser: false },
+      { rank: 3, name: 'Sneha Reddy', avatar: 'S', level: 12, levelTitle: 'Scholar', xp: 142000, badge: '🥉', isCurrentUser: false },
+      { rank: 4, name: 'Rohit Kumar', avatar: 'R', level: 10, levelTitle: 'Practitioner', xp: 98000, badge: '', isCurrentUser: false },
+      { rank: 5, name: 'Kishore M (You)', avatar: 'K', level: 7, levelTitle: 'Explorer', xp: 74200, badge: '', isCurrentUser: true },
+      { rank: 6, name: 'Neha Gupta', avatar: 'N', level: 8, levelTitle: 'Apprentice', xp: 68900, badge: '', isCurrentUser: false },
+    ],
+  },
+};

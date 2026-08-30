@@ -1,0 +1,36 @@
+export const progressData = {
+  overallProgress: 72,
+  weeklyActivity: [
+    { day: 'Mon', hours: 2.5, targetHours: 2.0 },
+    { day: 'Tue', hours: 3.2, targetHours: 2.0 },
+    { day: 'Wed', hours: 1.8, targetHours: 2.0 },
+    { day: 'Thu', hours: 4.0, targetHours: 2.0 },
+    { day: 'Fri', hours: 2.2, targetHours: 2.0 },
+    { day: 'Sat', hours: 3.8, targetHours: 3.0 },
+    { day: 'Sun', hours: 2.0, targetHours: 2.0 },
+  ],
+  stats: {
+    hoursLearned: 48.5,
+    hoursLearnedDelta: '+12% this week',
+    coursesCompleted: 8,
+    coursesTotal: 12,
+    skillsImproved: 14,
+    problemsSolved: 68,
+    currentStreak: 12,
+    streakMax: 18,
+  },
+  skillBreakdown: [
+    { name: 'JavaScript ES6+', percentage: 85, color: '#f59e0b' },
+    { name: 'React 19 & Architecture', percentage: 72, color: '#6366f1' },
+    { name: 'Node.js & Express APIs', percentage: 50, color: '#10b981' },
+    { name: 'SQL & PostgreSQL Queries', percentage: 40, color: '#0ea5e9' },
+    { name: 'Data Structures & Algorithms', percentage: 65, color: '#8b5cf6' },
+    { name: 'Docker & DevOps Deployments', percentage: 22, color: '#ec4899' },
+  ],
+  upcomingGoals: [
+    { id: 'g1', title: 'Finish React Custom Hooks module', current: 3, total: 5, completed: false },
+    { id: 'g2', title: 'Solve 20 Dynamic Programming problems', current: 12, total: 20, completed: false },
+    { id: 'g3', title: 'Complete Express Auth Middleware capstone', current: 1, total: 1, completed: true },
+    { id: 'g4', title: 'Deploy portfolio project to AWS', current: 0, total: 1, completed: false },
+  ],
+};
